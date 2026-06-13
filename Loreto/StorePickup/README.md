@@ -1,37 +1,26 @@
 # Loreto_StorePickup
 
-## Versão Magento
-
-Desenvolvido para Magento 2.4.x
-
 ## Descrição
 
-Módulo de método de entrega personalizado denominado:
+Implementação de um módulo de estudo para Magento 2 com o objetivo de atender à proposta da Tarefa 2 do teste técnico.
 
-Retirado na Loja
+O módulo tem como finalidade disponibilizar um método de entrega denominado **"Retirado na Loja"**, sem cálculo de frete.
 
-Características:
+## Observações
 
-- Não realiza cotação de frete.
-- Valor do frete igual a R$ 0,00.
-- Disponível para seleção no checkout.
-- Método salvo junto ao pedido.
+Não possuo experiência prévia com Magento 2. Este módulo foi desenvolvido como atividade de aprendizado, com base na documentação oficial e em referências da arquitetura da plataforma.
 
-## Instalação
-
-Copiar o módulo para:
-
-app/code/Loreto/StorePickup
-
-Executar:
-
-php bin/magento module:enable Loreto_StorePickup
-
-php bin/magento setup:upgrade
-
-php bin/magento cache:flush
+O objetivo foi compreender a estrutura básica de módulos Magento e a implementação de um método de entrega personalizado.
 
 ## Estrutura
 
-Loreto/
-└── StorePickup
+O módulo contém:
+
+* Registro do módulo.
+* Configuração básica do método de entrega.
+* Classe responsável pelo método "Retirado na Loja".
+* Arquivos de configuração necessários para integração com o Magento.
+
+## Repositório
+
+Este projeto foi desenvolvido exclusivamente para fins de avaliação técnica e estudo da plataforma Magento 2.
